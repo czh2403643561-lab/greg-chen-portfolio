@@ -1,0 +1,139 @@
+[
+  {
+    "slug": "crawlhub",
+    "name": "CrawlHub",
+    "category": "BROWSER EXTENSION / E-COMMERCE",
+    "title": "Less copying. More useful data.",
+    "summary": "Inspect product pages, select the fields that matter, and prepare structured data in one local browser workflow.",
+    "image": "01-page-analysis",
+    "status": "Functional prototype",
+    "tech": [
+      "JavaScript",
+      "Chrome Manifest V3",
+      "DOM APIs",
+      "Chrome storage",
+      "IndexedDB"
+    ],
+    "problem": "Preparing product listings often means moving between page inspection, field selection and repeated copy-and-paste. CrawlHub brings these tasks together inside the browser.",
+    "features": [
+      "Inspect an open page and download a structured analysis report.",
+      "Sample visible interactive elements automatically.",
+      "Select page elements manually and extract product-table rows.",
+      "Generate local CSV, JSON and XLSX data."
+    ],
+    "validation": "The supplied project record verifies three fictional product records (titles, image URLs and prices), control sampling, one selected title and a downloaded analysis report. CSV and XLSX generation were also checked. The video shows inspection, selection and report export.",
+    "limits": "Selected core functions verified with demo data. Site-specific 1688 image search and TikTok workflows await full live-site validation. Local installation is required; no hosted extension demo is available.",
+    "note": "Actual running extension with fictional sample products. An English presentation label layer was used; the underlying extension logic was unchanged.",
+    "screens": [
+      [
+        "01-page-analysis",
+        "Inspect a fictional product catalog"
+      ],
+      [
+        "02-auto-sampling",
+        "Group visible controls automatically"
+      ],
+      [
+        "03-field-selection",
+        "Select a product title manually"
+      ],
+      [
+        "04-report-export",
+        "Download the page-analysis report"
+      ]
+    ],
+    "demo": "30-second browser walkthrough",
+    "result": "A focused example of browser automation and structured data preparation."
+  },
+  {
+    "slug": "workspace",
+    "name": "Personal Reading & Knowledge Workspace",
+    "category": "CUSTOM APPLICATION / PRODUCTIVITY",
+    "title": "Read. Connect. Create.",
+    "summary": "A local desktop workspace for focused reading, source-linked notes, visual thinking and original writing.",
+    "image": "04-visual-knowledge-canvas",
+    "status": "Working Windows prototype",
+    "tech": [
+      "Electron",
+      "JavaScript",
+      "HTML / CSS",
+      "Node.js",
+      "Mammoth",
+      "sanitize-html",
+      "Local JSON"
+    ],
+    "problem": "Reading, notes, idea mapping and writing often live in separate tools. This workspace connects them while keeping source documents and working data on the user’s computer.",
+    "features": [
+      "Import DOCX and TXT documents, retain originals and navigate chapters.",
+      "Adjust typography and reading themes; highlight passages and save notes.",
+      "Create text nodes and draggable connections on a visual knowledge canvas.",
+      "Draft articles in a dedicated editor with local automatic saving."
+    ],
+    "validation": "The supplied project record verifies DOCX parsing, reading controls, highlights, saved notes, canvas text editing, article editing and persistence in an isolated local store. The demonstration uses original English sample material.",
+    "limits": "Under active refinement; final product acceptance and long-document scrolling work remain in progress. Physical iPhone use and complete cross-device workflows are not validated. DOCX content is reflowed rather than preserving exact Word pagination.",
+    "note": "Recorded from a running isolated desktop demonstration copy. English presentation labels do not represent a complete multilingual product release. Source code remains private.",
+    "screens": [
+      [
+        "01-library",
+        "A local document library"
+      ],
+      [
+        "02-reading-and-notes",
+        "Source-linked notes"
+      ],
+      [
+        "03-reading-typography",
+        "Adjustable reading typography"
+      ],
+      [
+        "04-visual-knowledge-canvas",
+        "Connected text nodes on the canvas"
+      ],
+      [
+        "05-writing-workspace",
+        "A dedicated writing environment"
+      ]
+    ],
+    "demo": "25-second desktop walkthrough",
+    "result": "A working desktop prototype connecting document reading, knowledge organization and writing."
+  },
+  {
+    "slug": "borrowed-light",
+    "name": "Borrowed Light",
+    "category": "INTERACTIVE WEB EXPERIENCE / PUZZLE GAME",
+    "title": "A different angle. A new path.",
+    "summary": "An isometric browser puzzle game built around perspective, spatial mechanisms and a journey through connected levels.",
+    "image": "game-level1",
+    "status": "Public playable build",
+    "tech": [
+      "JavaScript",
+      "WebGL",
+      "HTML / CSS",
+      "Canvas",
+      "Local storage",
+      "GitHub Pages"
+    ],
+    "problem": "A spatial puzzle should teach through interaction. Borrowed Light introduces the board and its mechanisms in early levels, then combines them in advanced chapters.",
+    "features": [
+      "Explore isometric spaces with perspective-based routes.",
+      "Work with bridges, lifts, ferries and other spatial mechanisms.",
+      "Move from introductory levels into advanced chapters; the published catalog lists 31 levels.",
+      "Switch between Simplified Chinese, English and Romanian; progress is stored locally in the browser."
+    ],
+    "validation": "This integration checked the public landing page, opened introductory Level 1 and advanced Level 9, and checked language switching on the landing page. The level count was checked against the published catalog. This is an entry-point check, not a full 31-level completion test.",
+    "limits": "Public browser build. Progress is local to the current browser and is not synced between devices. The full level set and all language strings were not revalidated in this integration.",
+    "note": "Board images are crops of actual screenshots captured from the public build. The project includes Shiyue code under Apache-2.0 (copyright BLCaptain); no claim of exclusive authorship of the underlying engine or assets is made.",
+    "screens": [
+      [
+        "game-level1",
+        "Introductory chapter: The Lockhouse Turn"
+      ],
+      [
+        "game-level9",
+        "Advanced chapter: The Turning Stair"
+      ]
+    ],
+    "demo": null,
+    "result": "An accessible public example of an interactive web experience, with a live browser-play entry point."
+  }
+]
